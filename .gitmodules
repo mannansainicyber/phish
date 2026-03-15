@@ -1,0 +1,3 @@
+[submodule "URL_CHECKER"]
+	path = URL_CHECKER
+	url = https://github.com/mannansainicyber/URL_CHECKER
